@@ -38,7 +38,7 @@ export function TranslationButton({ content }: TranslationButtonProps) {
       setSelectedLanguage(langCode)
     } catch (error) {
       console.error('Translation error:', error)
-      alert('Translation failed. Please check your OpenAI API key.')
+      alert('Translation failed. Please check your Google Translate API key.')
     } finally {
       setIsTranslating(false)
     }
